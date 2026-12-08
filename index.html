@@ -16,7 +16,7 @@
       type="font/woff2"
       crossorigin="anonymous"
     />
-    <link rel="stylesheet" href="Linear-Pricing.css" />
+    <link rel="stylesheet" href="style.css" />
     <title>Linear-Pricing</title>
   </head>
   <body>
@@ -162,6 +162,7 @@
               </header>
             </div>
             <div class="c1-t">
+              <input type="checkbox" id="toggle" class="toggle" checked />
               <section class="c1-ts">
                 <div class="c1-tsd">
                   <h3 class="c1-tsd-h">Free</h3>
@@ -318,7 +319,13 @@
                       <span class="c1tsdds">
                         <span class="c1-tsd-ds1">
                           <span class="c1-tsd-ds1-a">$</span>
-                          <span class="c1-tsd-ds1-b">10</span>
+                          <span class="c1-tsd-ds1-b">
+                          <span class="c1-tsd-ds1-bs c1-tsd-ds1-bs1" style="--tens:1;">
+                            0 1 2 3 4 5 6 7 8 9
+                          </span>
+                          <span class="c1-tsd-ds1-bs c1-tsd-ds1-bs2" style="--ones:2;">
+                            0 1 2 3 4 5 6 7 8 9
+                          </span></span>
                         </span>
                         <span class="c1-tsd-ds2">per user/month</span>
                       </span>
@@ -329,12 +336,6 @@
                   <div class="c1-tss-d">
                     <span class="c1-tss-ds" style="gap: 8px">
                       <span class="c1-tss-ds1">
-                        <input
-                          type="checkbox"
-                          id="toggle"
-                          class="toggle"
-                          checked
-                        />
                         <label for="toggle" class="switch"></label>
                       </span>
                       <span class="c1-tss-ds2">Billed yearly</span>
@@ -464,7 +465,14 @@
                     <span class="c1tsdds">
                       <span class="c1-tsd-ds1">
                         <span class="c1-tsd-ds1-a">$</span>
-                        <span class="c1-tsd-ds1-b">16</span>
+                        <span class="c1-tsd-ds1-b">
+                          <span class="c1-tsd-ds1-bs c1-tsd-ds1-bs1" style="--tens:1;">
+                            0 1 2 3 4 5 6 7 8 9
+                          </span>
+                          <span class="c1-tsd-ds1-bs c1-tsd-ds1-bs2" style="--ones:8;">
+                            0 1 2 3 4 5 6 7 8 9
+                          </span>
+                        </span>
                       </span>
                       <span class="c1-tsd-ds2">per user/month</span>
                     </span>
@@ -474,13 +482,7 @@
                   <div class="c1-tss-d">
                     <span class="c1-tss-ds" style="gap: 8px">
                       <span class="c1-tss-ds1">
-                        <input
-                          type="checkbox"
-                          id="toggle1"
-                          class="toggle"
-                          checked
-                        />
-                        <label for="toggle1" class="switch"></label>
+                        <label for="toggle" class="switch"></label>
                       </span>
                       <span class="c1-tss-ds2">Billed yearly</span>
                     </span>
