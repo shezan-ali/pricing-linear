@@ -359,10 +359,10 @@ ul {
   height: 1lh;
   overflow: hidden;
 }
-.c1-t:has(.toggle:checked) .c1-tsd-ds1-bs1 {
+.c1:has(.toggle:checked) .c1-tsd-ds1-bs1 {
   --d: calc( var(--tens) - 0);
 }
-.c1-t:has(.toggle:checked) .c1-tsd-ds1-bs2 {
+.c1:has(.toggle:checked) .c1-tsd-ds1-bs2 {
   --d: calc( var(--ones) - 2);
 }
 .c1-tsd-ds1-bs1 {
@@ -439,11 +439,11 @@ ul {
   display: none;
 }
 
-.c1-t:has(.toggle:checked) .switch {
+.c1:has(.toggle:checked) .switch {
   background-color: #5e6ad2;
 }
 
-.c1-t:has(.toggle:checked) .switch::after {
+.c1:has(.toggle:checked) .switch::after {
   transform: translateX(12px);
 }
 
